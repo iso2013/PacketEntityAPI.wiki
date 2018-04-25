@@ -1,6 +1,6 @@
 [Home](https://github.com/iso2013/PacketEntityAPI/wiki) ⋅ [Javadocs](https://iso2013.github.io/PacketEntityAPI/javadocs/)
 ***
-Getting Started
+[Getting Started](https://github.com/iso2013/PacketEntityAPI/wiki/Getting-Started)
 
 Obtaining an API Instance
 ***
