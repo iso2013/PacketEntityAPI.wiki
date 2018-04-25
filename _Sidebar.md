@@ -1,7 +1,7 @@
 Home
 ***
-* Getting Started
-* Obtaining an API Instance
+Getting Started
+Obtaining an API Instance
 ***
 Listeners:
 * Registering a Listener
