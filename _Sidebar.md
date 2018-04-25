@@ -1,28 +1,28 @@
-Home
+[Home](https://github.com/iso2013/PacketEntityAPI/wiki) ⋅ [Javadocs](https://iso2013.github.io/PacketEntityAPI/javadocs/)
 ***
 Getting Started
 
 Obtaining an API Instance
 ***
-Listeners:
-* Registering a Listener
-
 Fake Entities:
 * Creating a Fake Entity
-
-Packets:
-* Creating Packets
-* Sending Packets
-* Queueing Packets
 
 Hitboxes:
 * Creating Hitboxes
 * Setting a Hitbox
 * Hitbox Limitations
 
+Listeners:
+* Registering a Listener
+
 Modifiers:
 * Obtaining Modifiers
 * Modifying an Entity
+
+Packets:
+* Creating Packets
+* Sending Packets
+* Queueing Packets
 
 ***
 <center>
