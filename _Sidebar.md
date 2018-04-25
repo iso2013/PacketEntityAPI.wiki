@@ -7,7 +7,7 @@ Obtaining an API Instance
 Listeners:
 * Registering a Listener
 
-Entities:
+Fake Entities:
 * Creating a Fake Entity
 
 Packets:
