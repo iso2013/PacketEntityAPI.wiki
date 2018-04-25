@@ -4,8 +4,8 @@
 
 [Obtaining an API Instance](https://github.com/iso2013/PacketEntityAPI/wiki/Obtaining-an-API-Instance)
 ***
-Fake Entities:
-* Creating a Fake Entity
+[Fake Entities](https://github.com/iso2013/PacketEntityAPI/wiki/Fake-Entities):
+* [Creating a Fake Entity](https://github.com/iso2013/PacketEntityAPI/wiki/Creating-a-Fake-Entity)
 
 Hitboxes:
 * Creating Hitboxes
