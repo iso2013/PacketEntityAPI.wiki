@@ -2,7 +2,7 @@
 ***
 [Getting Started](https://github.com/iso2013/PacketEntityAPI/wiki/Getting-Started)
 
-Obtaining an API Instance
+[Obtaining an API Instance](https://github.com/iso2013/PacketEntityAPI/wiki/Obtaining-an-API-Instance)
 ***
 Fake Entities:
 * Creating a Fake Entity
