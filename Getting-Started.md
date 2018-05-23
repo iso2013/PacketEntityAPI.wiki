@@ -2,12 +2,8 @@
 ### Repository:
 ```xml
 <repository>
-    <id>peapi-mvn-repo</id>
-    <url>https://raw.github.com/iso2013/PacketEntityAPI/mvn-repo/</url>
-    <snapshots>
-        <enabled>true</enabled>
-        <updatePolicy>always</updatePolicy>
-    </snapshots>
+    <id>iso2013-repo</id>
+    <url>https://iso2013.github.com/repo/</url>
 </repository>
 ```
 ### Dependency (API):
