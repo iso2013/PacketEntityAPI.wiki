@@ -3,7 +3,7 @@
 ```xml
 <repository>
     <id>iso2013-repo</id>
-    <url>https://iso2013.github.com/repo/</url>
+    <url>https://iso2013.github.io/repo/</url>
 </repository>
 ```
 ### Dependency (API):
