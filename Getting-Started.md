@@ -20,8 +20,3 @@
 ```scala
 compile "net.blitzcube.peapi:API:PUT VERSION HERE"
 ```
-
-### Dependency (Plugin) - **for shading only:**
-```scala
-compile "net.blitzcube.peapi:Plugin:PUT VERSION HERE"
-```
