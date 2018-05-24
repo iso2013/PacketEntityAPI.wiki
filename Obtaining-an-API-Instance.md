@@ -1,11 +1,12 @@
-Due to the way PacketEntityAPI supports shading, you must call a static initializer function in your #onEnable to get an instance. The method accepts a plugin object and a function to run once the API is complete. This function is where you should register listeners and store a copy of the API for later use. For example:
+Just cast the plugin object to the API instance. For example:
 
+(This is just an example, you should, of course, check to ensure the plugin is loaded.)
 ```java
 public class ExamplePlugin extends JavaPlugin {
     private IPacketEntityAPI instance;
 
     public void onEnable() {
-        PacketEntityAPI.initialize(this, api -> this.instance = api);
+        instance = (IPacketEntityAPI) Bukkit.getPluginManager().getPlugin("PacketEntityAPI");
     }
 }
 ```
