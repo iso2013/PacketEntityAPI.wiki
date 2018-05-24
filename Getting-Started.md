@@ -23,8 +23,6 @@
     <version>PUT VERSION HERE</version>
 </dependency>
 ```
-### Shading information (important):
-**You must change the location of the net.blitzcube.peapi classes, but __not__ the net.blitzcube.peapi.api package!**
 
 # Using Gradle
 ### Dependency (API):
