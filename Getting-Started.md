@@ -15,15 +15,6 @@
 </dependency>
 ```
 
-### Dependency (Plugin) - **for shading only:**
-```xml
-<dependency>
-    <groupId>net.blitzcube.peapi</groupId>
-    <artifactId>Plugin</artifactId>
-    <version>PUT VERSION HERE</version>
-</dependency>
-```
-
 # Using Gradle
 ### Dependency (API):
 ```scala
